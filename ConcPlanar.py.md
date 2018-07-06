@@ -1,6 +1,6 @@
 Command line options for ConcPlanar.py
 
-* --ID XXXX.fchk : Specify the name of the .fchk file (without suffix) that should, by default, be found in the Data folder (see [[ConcDirs.cfg]] for details on the folder structure)
+* --ID FILENAME : Specify the Gaussian fchk file FILENAME.fchk for the molecule of interest (without suffix) that should, by default, be found in the Data folder (see [[ConcDirs.cfg]] for details on the folder structure)
 * --BondAxes A-B:C-D : Specify two bonds to use as axes for the plane. Note, bonds are given in the same order as the .fchk file and begin from 0 and end at (N-1) for an N atom system.
 * --BondPos A-B,f : Use a point f along the bond A-B for your reference value
 * --Centre : Centre the output plane at the point specified via BondPos
