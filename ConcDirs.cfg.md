@@ -1,4 +1,4 @@
-The ConcDirs.cfg file is a yaml formatted file specifying key directories for the Conc programs. These areL
+The ConcDirs.cfg file is a yaml formatted file specifying key directories for the [[Home|Concurrence]] programs. These areL
 
 Data : DATADIR # Where .fchk files are read from and .log files are written to
 Images : IMAGESDIR # Where png images are written to
